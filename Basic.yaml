@@ -1,0 +1,19 @@
+AWSTemplateFormatVersion: 2010-09-09
+Description: create basic s3 bucket  
+#Metadata: 
+
+#Parameters: 
+
+#Mappings: 
+
+#Conditions: 
+
+Resources:
+   mybucketmatan:
+     Type: "AWS::S3::Bucket"
+     
+    
+  
+   
+
+#Outputs:
